@@ -5,7 +5,7 @@
 
 <br>
 
-> **📖 Comprehensive Project Report:** > For the complete academic manuscript, detailed mathematical formulations, and visual ablation studies, please refer to the [`vrdl_finalp_report.pdf`](./vrdl_finalp_report.pdf) located in the root of this repository.
+> **📖 Comprehensive Project Report:** > For the complete architectural specifications, empirical baseline comparisons, and visual ablation studies, please refer to the [`vrdl_finalp_report.pdf`](./vrdl_finalp_report.pdf) located in the root of this repository.
 
 ## Overview
 The automated delineation of micro-capillaries in histological imagery presents a complex computer vision challenge due to extreme morphological variance and dense spatial clustering. Standard multi-stage frameworks frequently suffer from bounding-box starvation and anchor-geometry mismatch when processing heterogeneous tissue matrices. 
