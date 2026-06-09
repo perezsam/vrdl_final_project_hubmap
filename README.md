@@ -1,5 +1,10 @@
 # HuBMAP - Hacking the Human Vasculature: Microvascular Instance Segmentation via Swin-Base Transformers
 
+**Group 16 — National Yang Ming Chiao Tung University** `314540033` Samuel Perez &nbsp;&nbsp;|&nbsp;&nbsp; `314540010` Imrose Batterywala  
+`314561003` Basetti Sai Viswas &nbsp;&nbsp;|&nbsp;&nbsp; `314561005` Darius Lung  
+
+<br>
+
 > **📖 Comprehensive Project Report:** > For the complete academic manuscript, detailed mathematical formulations, and visual ablation studies, please refer to the [`vrdl_finalp_report.pdf`](./vrdl_finalp_report.pdf) located in the root of this repository.
 
 ## Overview
