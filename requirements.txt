@@ -1,0 +1,11 @@
+torch==2.4.1
+torchvision==0.19.1
+torchaudio==2.4.1
+numpy<2.0.0
+opencv-python-headless<4.10.0
+albumentations>=1.3.0
+scikit-learn
+pandas
+matplotlib
+tqdm
+graphviz
